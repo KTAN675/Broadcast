@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "513791248484",
+    "project_id": "broadcast-619bf",
+    "storage_bucket": "broadcast-619bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:513791248484:android:d42126838d8e49031c3771",
+        "android_client_info": {
+          "package_name": "com.example.broadcast"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEX9irs80CKEpdiPJmXBiL7vTMbzQFr8Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
